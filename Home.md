@@ -21,7 +21,7 @@ Select the data type you want to view from the 'Data type' dropdown menu.
 
 Select the area of which you want to view the data from the 'Area' dropdown menu. There are currently 2 options: 'Current view' (default) and 'All data'.
 
-Press 'View data' to view the data. An asynchronous API call will be made. After downloading all the selected data, a message will be shown.
+Press 'View data' to view the data. An asynchronous API call will be made. After downloading all the selected data, a message will be shown in QGIS to notify the user.
 
 ### Public data
 
@@ -31,4 +31,4 @@ Select the data type you want to view from the 'Data type' dropdown menu.
 
 Select the area of which you want to view the data from the 'Area' dropdown menu. There are currently 2 options: 'Current view' (default) and 'All data'.
 
-Press 'View data' to view the data. An asynchronous API call will be made. After downloading all the selected data, a message will be shown.
+Press 'View data' to view the data. An asynchronous API call will be made. After downloading all the selected data, a message will be shown in QGIS to notify the user.
